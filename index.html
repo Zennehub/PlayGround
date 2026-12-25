@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HONOR LEGENDS</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="vignette"></div>
+
+  <section id="class-select">
+    <div class="brand"><span>HONOR</span><b>LEGENDS</b></div>
+    <p class="subtitle">ELIGE TU CLASE</p>
+    <div class="class-grid">
+      <button class="class-card active" data-class="paladin">
+        <div class="class-icon"><span>✦</span></div>
+        <h2>PALADÍN</h2>
+        <p>Espada · Escudo · Magia divina</p>
+        <div class="stat"><span>VIDA</span><b>100</b></div>
+      </button>
+      <button class="class-card" data-class="warrior">
+        <div class="class-icon warrior"><span>⚔</span></div>
+        <h2>GUERRERO</h2>
+        <p>Gran armadura · Ataques físicos</p>
+        <div class="stat"><span>VIDA</span><b>100</b></div>
+      </button>
+    </div>
+    <button id="play">JUGAR</button>
+  </section>
+
+  <div id="hud">
+    <div id="health-wrap"><div id="class-name">PALADÍN</div><div id="health-bar"><div id="health-fill"></div></div><strong id="health-text">100 / 100</strong></div>
+    <div id="objective">MISIONES <span>Derrota 3 enemigos</span></div>
+    <div id="crosshair"></div>
+  </div>
+
+  <div id="ability-bar">
+    <div class="ability"><kbd>1</kbd><span class="a-icon sword">⚔</span><small>Golpe</small></div>
+    <div class="ability"><kbd>2</kbd><span class="a-icon burst">✦</span><small>Habilidad</small></div>
+    <div class="ability"><kbd>ESPACIO</kbd><span class="a-icon jump">↑</span><small>Salto</small></div>
+  </div>
+
+  <div id="toast"></div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
